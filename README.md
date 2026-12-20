@@ -40,6 +40,6 @@ Tested with Python 3.12 (sandbox) and 3.13.3 (original experiments), NumPy 2.5, 
 
 ## Citation and licence
 
-Code: MIT (`LICENSE`). Manuscript text and figures: © the author; archived data: public domain (strike data) and CC BY 4.0 (results). Please cite the article and this archive (`CITATION.cff`; Zenodo DOI to be added).
+Code: MIT (`LICENSE`). Manuscript text and figures: © the author; archived data: public domain (strike data) and CC BY 4.0 (results). Please cite the article and this archive (`CITATION.cff`; (https://doi.org/10.5281/zenodo.2545866)).
 
 Contact: Mohammad Hossein Sattarkhan, mh.sattarkhan@stu.yazd.ac.ir
