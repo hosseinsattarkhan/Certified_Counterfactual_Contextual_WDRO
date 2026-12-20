@@ -1,5 +1,5 @@
 [project]
-name = "certified-counterfactual-dro"
+name = "Certified_Counterfactual_Contextual_WDRO"
 version = "1.0.0"
 description = "Replication package: certified counterfactual explanations in contextual Wasserstein distributionally robust optimization"
 requires-python = ">=3.11"
