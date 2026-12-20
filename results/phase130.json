@@ -1,0 +1,2457 @@
+{
+  "support": [
+    16,
+    28,
+    37
+  ],
+  "forward": [
+    {
+      "radius": "0",
+      "context": [
+        "0",
+        "0"
+      ],
+      "cbc": 25.0,
+      "highs": 25.0,
+      "exact": "25"
+    },
+    {
+      "radius": "0",
+      "context": [
+        "1",
+        "0"
+      ],
+      "cbc": 55.0,
+      "highs": 55.0,
+      "exact": "55"
+    },
+    {
+      "radius": "0",
+      "context": [
+        "0",
+        "1"
+      ],
+      "cbc": 37.0,
+      "highs": 37.0,
+      "exact": "37"
+    },
+    {
+      "radius": "0",
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "cbc": 44.0,
+      "highs": 44.0,
+      "exact": "44"
+    },
+    {
+      "radius": "0",
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "cbc": 41.2,
+      "highs": 41.2,
+      "exact": "206/5"
+    },
+    {
+      "radius": "1/10",
+      "context": [
+        "0",
+        "0"
+      ],
+      "cbc": 30.1,
+      "highs": 30.1,
+      "exact": "301/10"
+    },
+    {
+      "radius": "1/10",
+      "context": [
+        "1",
+        "0"
+      ],
+      "cbc": 55.0,
+      "highs": 55.0,
+      "exact": "55"
+    },
+    {
+      "radius": "1/10",
+      "context": [
+        "0",
+        "1"
+      ],
+      "cbc": 41.2,
+      "highs": 41.2,
+      "exact": "206/5"
+    },
+    {
+      "radius": "1/10",
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "cbc": 48.2,
+      "highs": 48.2,
+      "exact": "241/5"
+    },
+    {
+      "radius": "1/10",
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "cbc": 45.400000000000006,
+      "highs": 45.4,
+      "exact": "227/5"
+    },
+    {
+      "radius": "3/10",
+      "context": [
+        "0",
+        "0"
+      ],
+      "cbc": 40.3,
+      "highs": 40.3,
+      "exact": "403/10"
+    },
+    {
+      "radius": "3/10",
+      "context": [
+        "1",
+        "0"
+      ],
+      "cbc": 55.0,
+      "highs": 55.0,
+      "exact": "55"
+    },
+    {
+      "radius": "3/10",
+      "context": [
+        "0",
+        "1"
+      ],
+      "cbc": 49.6,
+      "highs": 49.599999999999994,
+      "exact": "248/5"
+    },
+    {
+      "radius": "3/10",
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "cbc": 53.8,
+      "highs": 53.8,
+      "exact": "269/5"
+    },
+    {
+      "radius": "3/10",
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "cbc": 53.8,
+      "highs": 53.8,
+      "exact": "269/5"
+    }
+  ],
+  "inverse": [
+    {
+      "radius": "0",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": "5/7",
+      "witness": [
+        "6/7",
+        "1/7"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": "13/21",
+      "witness": [
+        "17/21",
+        "4/21"
+      ],
+      "regret": "1"
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": "2/7",
+      "witness": [
+        "13/21",
+        "1/3"
+      ],
+      "regret": "5"
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": "39/35",
+      "witness": [
+        "6/7",
+        "1/7"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": "107/105",
+      "witness": [
+        "17/21",
+        "4/21"
+      ],
+      "regret": "1"
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": "67/105",
+      "witness": [
+        "13/21",
+        "8/21"
+      ],
+      "regret": "5"
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": "1/5",
+      "witness": [
+        "2/15",
+        "1/3"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": "1/6",
+      "witness": [
+        "1/6",
+        "1/3"
+      ],
+      "regret": "1"
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": "1/30",
+      "witness": [
+        "3/10",
+        "1/3"
+      ],
+      "regret": "5"
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": "3/10",
+      "witness": [
+        "0",
+        "1/2"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": "31/120",
+      "witness": [
+        "0",
+        "13/24"
+      ],
+      "regret": "1"
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": "17/150",
+      "witness": [
+        "13/150",
+        "3/5"
+      ],
+      "regret": "5"
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": "2/3",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "regret": "5"
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": "4/5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "regret": "5"
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": "0",
+      "witness": [
+        "1/3",
+        "1/3"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": "0",
+      "witness": [
+        "1/3",
+        "1/3"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": "0",
+      "witness": [
+        "1/3",
+        "1/3"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": "0",
+      "witness": [
+        "1/5",
+        "3/5"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": "0",
+      "witness": [
+        "1/5",
+        "3/5"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": "0",
+      "witness": [
+        "1/5",
+        "3/5"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "0",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": "34/105",
+      "witness": [
+        "23/35",
+        "1/3"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": "29/105",
+      "witness": [
+        "64/105",
+        "1/3"
+      ],
+      "regret": "1"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": "3/35",
+      "witness": [
+        "44/105",
+        "1/3"
+      ],
+      "regret": "5"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": "5/7",
+      "witness": [
+        "23/35",
+        "12/35"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": "13/21",
+      "witness": [
+        "64/105",
+        "41/105"
+      ],
+      "regret": "1"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": "5/21",
+      "witness": [
+        "44/105",
+        "61/105"
+      ],
+      "regret": "5"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": "6/25",
+      "witness": [
+        "7/75",
+        "1/3"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": "31/150",
+      "witness": [
+        "19/150",
+        "1/3"
+      ],
+      "regret": "1"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": "11/150",
+      "witness": [
+        "13/50",
+        "1/3"
+      ],
+      "regret": "5"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": "7/20",
+      "witness": [
+        "0",
+        "9/20"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": "37/120",
+      "witness": [
+        "0",
+        "59/120"
+      ],
+      "regret": "1"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": "23/150",
+      "witness": [
+        "7/150",
+        "3/5"
+      ],
+      "regret": "5"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": "0",
+      "witness": [
+        "1/3",
+        "1/3"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": "0",
+      "witness": [
+        "1/3",
+        "1/3"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": "0",
+      "witness": [
+        "1/3",
+        "1/3"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": "0",
+      "witness": [
+        "1/5",
+        "3/5"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": "0",
+      "witness": [
+        "1/5",
+        "3/5"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": "0",
+      "witness": [
+        "1/5",
+        "3/5"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "1/10",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": "2/35",
+      "witness": [
+        "41/105",
+        "1/3"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": "1/105",
+      "witness": [
+        "12/35",
+        "1/3"
+      ],
+      "regret": "1"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": "0",
+      "witness": [
+        "1/3",
+        "1/3"
+      ],
+      "regret": "6/5"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": "2/35",
+      "witness": [
+        "9/35",
+        "3/5"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": "1/105",
+      "witness": [
+        "22/105",
+        "3/5"
+      ],
+      "regret": "1"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": "0",
+      "witness": [
+        "1/5",
+        "3/5"
+      ],
+      "regret": "6/5"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": "7/15",
+      "witness": [
+        "0",
+        "1/5"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": "2/5",
+      "witness": [
+        "0",
+        "4/15"
+      ],
+      "regret": "1"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": "7/30",
+      "witness": [
+        "1/10",
+        "1/3"
+      ],
+      "regret": "5"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": "3/5",
+      "witness": [
+        "0",
+        "1/5"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": "8/15",
+      "witness": [
+        "0",
+        "4/15"
+      ],
+      "regret": "1"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": "4/15",
+      "witness": [
+        "0",
+        "8/15"
+      ],
+      "regret": "5"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": "0",
+      "witness": [
+        "1/3",
+        "1/3"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": "0",
+      "witness": [
+        "1/3",
+        "1/3"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": "0",
+      "witness": [
+        "1/3",
+        "1/3"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": "0",
+      "witness": [
+        "1/5",
+        "3/5"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": "0",
+      "witness": [
+        "1/5",
+        "3/5"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": "0",
+      "witness": [
+        "1/5",
+        "3/5"
+      ],
+      "regret": "0"
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/3",
+        "1/3"
+      ],
+      "epsilon": "5",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "0",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "1",
+      "distance": null
+    },
+    {
+      "radius": "3/10",
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "context": [
+        "1/5",
+        "3/5"
+      ],
+      "epsilon": "5",
+      "distance": null
+    }
+  ]
+}

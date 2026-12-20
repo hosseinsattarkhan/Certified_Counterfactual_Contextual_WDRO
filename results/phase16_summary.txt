@@ -1,0 +1,3 @@
+fresh feasible 51 calls 543.3 offline 0 comparisons 417.57 seconds 0.0001996226599999318
+reuse feasible 51 calls 64 offline 0 comparisons 417.57 seconds 0.00018254696000326475
+learned feasible 51 calls 64 offline 640 comparisons 95.49 seconds 0.0002512958599959347

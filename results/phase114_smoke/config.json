@@ -1,0 +1,16 @@
+{
+  "sizes": [
+    4
+  ],
+  "scenarios": [
+    3
+  ],
+  "seeds": 1,
+  "requests": 2,
+  "budgets": [
+    4
+  ],
+  "limit": 0,
+  "quick": true,
+  "out": "phase114_smoke"
+}

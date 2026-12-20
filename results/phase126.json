@@ -1,0 +1,802 @@
+[
+  {
+    "n": 4,
+    "seed": 2,
+    "S": 3,
+    "target": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.06888888888888892
+      ],
+      "distance": 0.731111111111111,
+      "inverse_relaxation_objective": 0.731111111111111,
+      "forward_lower_bound": 32.78888888888889,
+      "forward_upper_bound": 32.78888888888889,
+      "target_value": 32.83888888888889,
+      "regret_upper": 0.04999999999999716,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      "329/450",
+      null
+    ],
+    "status": "exact_replacement",
+    "original_valid": false,
+    "context": [
+      "0",
+      "31/450"
+    ],
+    "distance": "329/450",
+    "regret": "1/20",
+    "distance_error": 1.1102230246251565e-16,
+    "original_regret": "500000000000007/10000000000000000"
+  },
+  {
+    "n": 4,
+    "seed": 2,
+    "S": 3,
+    "target": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.06888888888888892
+      ],
+      "distance": 0.731111111111111,
+      "inverse_relaxation_objective": 0.731111111111111,
+      "forward_lower_bound": 32.78888888888889,
+      "forward_upper_bound": 32.78888888888889,
+      "target_value": 32.83888888888889,
+      "regret_upper": 0.04999999999999716,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      "329/450",
+      null
+    ],
+    "status": "exact_replacement",
+    "original_valid": false,
+    "context": [
+      "0",
+      "31/450"
+    ],
+    "distance": "329/450",
+    "regret": "1/20",
+    "distance_error": 1.1102230246251565e-16,
+    "original_regret": "500000000000007/10000000000000000"
+  },
+  {
+    "n": 4,
+    "seed": 2,
+    "S": 4,
+    "target": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.2,
+        0.6
+      ],
+      "distance": 0.0,
+      "inverse_relaxation_objective": 0.0,
+      "forward_lower_bound": 35.2,
+      "forward_upper_bound": 35.2,
+      "target_value": 35.2,
+      "regret_upper": 0.0,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "59/120",
+      "7/24",
+      "0"
+    ],
+    "status": "exact_replacement",
+    "original_valid": true,
+    "context": [
+      "1/5",
+      "3/5"
+    ],
+    "distance": "0",
+    "regret": "0",
+    "distance_error": 0.0,
+    "original_regret": "0"
+  },
+  {
+    "n": 4,
+    "seed": 2,
+    "S": 4,
+    "target": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.6,
+        0.2
+      ],
+      "distance": 0.0,
+      "inverse_relaxation_objective": 0.0,
+      "forward_lower_bound": 37.00000000000001,
+      "forward_upper_bound": 37.0,
+      "target_value": 37.0,
+      "regret_upper": -7.105427357601002e-15,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "59/120",
+      "0",
+      "11/120"
+    ],
+    "status": "exact_replacement",
+    "original_valid": true,
+    "context": [
+      "3/5",
+      "1/5"
+    ],
+    "distance": "0",
+    "regret": "0",
+    "distance_error": 0.0,
+    "original_regret": "0"
+  },
+  {
+    "n": 4,
+    "seed": 3,
+    "S": 3,
+    "target": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.12400000000000005
+      ],
+      "distance": 0.6759999999999999,
+      "inverse_relaxation_objective": 0.6759999999999999,
+      "forward_lower_bound": 25.994,
+      "forward_upper_bound": 25.994,
+      "target_value": 26.044,
+      "regret_upper": 0.05000000000000071,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      "169/250",
+      null
+    ],
+    "status": "exact_replacement",
+    "original_valid": false,
+    "context": [
+      "0",
+      "31/250"
+    ],
+    "distance": "169/250",
+    "regret": "1/20",
+    "distance_error": 1.1102230246251565e-16,
+    "original_regret": "80000000000001/1600000000000000"
+  },
+  {
+    "n": 4,
+    "seed": 3,
+    "S": 3,
+    "target": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.12400000000000005
+      ],
+      "distance": 0.6759999999999999,
+      "inverse_relaxation_objective": 0.6759999999999999,
+      "forward_lower_bound": 25.994,
+      "forward_upper_bound": 25.994,
+      "target_value": 26.044,
+      "regret_upper": 0.05000000000000071,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      "169/250",
+      null
+    ],
+    "status": "exact_replacement",
+    "original_valid": false,
+    "context": [
+      "0",
+      "31/250"
+    ],
+    "distance": "169/250",
+    "regret": "1/20",
+    "distance_error": 1.1102230246251565e-16,
+    "original_regret": "80000000000001/1600000000000000"
+  },
+  {
+    "n": 4,
+    "seed": 3,
+    "S": 4,
+    "target": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.025000000000000085,
+        0.6
+      ],
+      "distance": 0.17499999999999993,
+      "inverse_relaxation_objective": 0.17499999999999993,
+      "forward_lower_bound": 31.625000000000004,
+      "forward_upper_bound": 31.625000000000004,
+      "target_value": 31.675000000000004,
+      "regret_upper": 0.05000000000000071,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      null,
+      null,
+      "83/160",
+      "7/40",
+      null,
+      null
+    ],
+    "status": "exact_replacement",
+    "original_valid": false,
+    "context": [
+      "1/40",
+      "3/5"
+    ],
+    "distance": "7/40",
+    "regret": "1/20",
+    "distance_error": 5.551115123125783e-17,
+    "original_regret": "5000000000000153/100000000000000000"
+  },
+  {
+    "n": 4,
+    "seed": 3,
+    "S": 4,
+    "target": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.10555555555555568,
+        0.2
+      ],
+      "distance": 0.4944444444444443,
+      "inverse_relaxation_objective": 0.4944444444444443,
+      "forward_lower_bound": 29.733333333333334,
+      "forward_upper_bound": 29.733333333333338,
+      "target_value": 29.78333333333334,
+      "regret_upper": 0.05000000000000426,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      null,
+      null,
+      "83/160",
+      "89/180",
+      null,
+      null
+    ],
+    "status": "exact_replacement",
+    "original_valid": false,
+    "context": [
+      "19/180",
+      "1/5"
+    ],
+    "distance": "89/180",
+    "regret": "1/20",
+    "distance_error": 1.6653345369377348e-16,
+    "original_regret": "156250000000007/3125000000000000"
+  },
+  {
+    "n": 6,
+    "seed": 2,
+    "S": 3,
+    "target": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.0025000000000000356
+      ],
+      "distance": 0.7974999999999999,
+      "inverse_relaxation_objective": 0.7974999999999999,
+      "forward_lower_bound": 23.353749999999994,
+      "forward_upper_bound": 23.35375,
+      "target_value": 23.403750000000002,
+      "regret_upper": 0.050000000000007816,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      "319/400",
+      null
+    ],
+    "status": "exact_replacement",
+    "original_valid": false,
+    "context": [
+      "0",
+      "1/400"
+    ],
+    "distance": "319/400",
+    "regret": "1/20",
+    "distance_error": 1.1102230246251565e-16,
+    "original_regret": "6250000000000089/125000000000000000"
+  },
+  {
+    "n": 6,
+    "seed": 2,
+    "S": 3,
+    "target": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.0025000000000000356
+      ],
+      "distance": 0.7975,
+      "inverse_relaxation_objective": 0.7975,
+      "forward_lower_bound": 23.353749999999994,
+      "forward_upper_bound": 23.35375,
+      "target_value": 23.403750000000002,
+      "regret_upper": 0.050000000000007816,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      "319/400",
+      null
+    ],
+    "status": "exact_replacement",
+    "original_valid": false,
+    "context": [
+      "0",
+      "1/400"
+    ],
+    "distance": "319/400",
+    "regret": "1/20",
+    "distance_error": 0.0,
+    "original_regret": "6250000000000089/125000000000000000"
+  },
+  {
+    "n": 6,
+    "seed": 2,
+    "S": 4,
+    "target": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.2,
+        0.6
+      ],
+      "distance": 0.0,
+      "inverse_relaxation_objective": 0.0,
+      "forward_lower_bound": 25.9,
+      "forward_upper_bound": 25.900000000000002,
+      "target_value": 25.900000000000002,
+      "regret_upper": 3.552713678800501e-15,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      null,
+      null,
+      "63/80",
+      "13/45",
+      "1/4",
+      "0"
+    ],
+    "status": "exact_replacement",
+    "original_valid": true,
+    "context": [
+      "1/5",
+      "3/5"
+    ],
+    "distance": "0",
+    "regret": "0",
+    "distance_error": 0.0,
+    "original_regret": "0"
+  },
+  {
+    "n": 6,
+    "seed": 2,
+    "S": 4,
+    "target": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.6,
+        0.2
+      ],
+      "distance": 0.0,
+      "inverse_relaxation_objective": 0.0,
+      "forward_lower_bound": 28.650000000000002,
+      "forward_upper_bound": 28.65,
+      "target_value": 28.65,
+      "regret_upper": -3.552713678800501e-15,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      null,
+      null,
+      "1/7",
+      "0",
+      "3/35",
+      "4/45"
+    ],
+    "status": "exact_replacement",
+    "original_valid": true,
+    "context": [
+      "3/5",
+      "1/5"
+    ],
+    "distance": "0",
+    "regret": "0",
+    "distance_error": 0.0,
+    "original_regret": "0"
+  },
+  {
+    "n": 6,
+    "seed": 3,
+    "S": 3,
+    "target": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.10500000000000007
+      ],
+      "distance": 0.6949999999999998,
+      "inverse_relaxation_objective": 0.6949999999999998,
+      "forward_lower_bound": 25.7275,
+      "forward_upper_bound": 25.727500000000003,
+      "target_value": 25.777500000000003,
+      "regret_upper": 0.05000000000000426,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      "139/200",
+      null
+    ],
+    "status": "exact_replacement",
+    "original_valid": false,
+    "context": [
+      "0",
+      "21/200"
+    ],
+    "distance": "139/200",
+    "regret": "1/20",
+    "distance_error": 1.1102230246251565e-16,
+    "original_regret": "500000000000007/10000000000000000"
+  },
+  {
+    "n": 6,
+    "seed": 3,
+    "S": 3,
+    "target": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.10500000000000007
+      ],
+      "distance": 0.695,
+      "inverse_relaxation_objective": 0.695,
+      "forward_lower_bound": 25.7275,
+      "forward_upper_bound": 25.727500000000003,
+      "target_value": 25.777500000000003,
+      "regret_upper": 0.05000000000000426,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      "139/200",
+      null
+    ],
+    "status": "exact_replacement",
+    "original_valid": false,
+    "context": [
+      "0",
+      "21/200"
+    ],
+    "distance": "139/200",
+    "regret": "1/20",
+    "distance_error": 0.0,
+    "original_regret": "500000000000007/10000000000000000"
+  },
+  {
+    "n": 6,
+    "seed": 3,
+    "S": 4,
+    "target": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.01538461538461545,
+        0.6
+      ],
+      "distance": 0.18461538461538457,
+      "inverse_relaxation_objective": 0.18461538461538457,
+      "forward_lower_bound": 30.011538461538457,
+      "forward_upper_bound": 30.01153846153846,
+      "target_value": 30.061538461538465,
+      "regret_upper": 0.050000000000007816,
+      "residual": 2.220446049250313e-15,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      null,
+      null,
+      "1447/2600",
+      "12/65",
+      null,
+      null
+    ],
+    "status": "exact_replacement",
+    "original_valid": false,
+    "context": [
+      "1/65",
+      "3/5"
+    ],
+    "distance": "12/65",
+    "regret": "1/20",
+    "distance_error": 5.551115123125783e-17,
+    "original_regret": "1000000000000017/20000000000000000"
+  },
+  {
+    "n": 6,
+    "seed": 3,
+    "S": 4,
+    "target": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.07692307692307687,
+        0.2
+      ],
+      "distance": 0.5230769230769231,
+      "inverse_relaxation_objective": 0.5230769230769231,
+      "forward_lower_bound": 28.257692307692306,
+      "forward_upper_bound": 28.257692307692306,
+      "target_value": 28.307692307692307,
+      "regret_upper": 0.05000000000000071,
+      "residual": 8.881784197001252e-16,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "branch_minima": [
+      null,
+      null,
+      null,
+      null,
+      "1447/2600",
+      "34/65",
+      null,
+      null
+    ],
+    "status": "exact_replacement",
+    "original_valid": true,
+    "context": [
+      "1/13",
+      "1/5"
+    ],
+    "distance": "34/65",
+    "regret": "1/20",
+    "distance_error": 0.0,
+    "original_regret": "4999999999999931/100000000000000000"
+  }
+]

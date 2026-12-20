@@ -1,0 +1,6566 @@
+{
+  "rows": [
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "31/45",
+      "context": [
+        "0",
+        "1/9"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.011119171000018468,
+      "reference_seconds": 0.0025959979999470306,
+      "iterations": 4
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "11/16",
+      "context": [
+        "0",
+        "9/80"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.0042829940000501665,
+      "reference_seconds": 0.0021566689999872324,
+      "iterations": 4
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "27/40",
+      "context": [
+        "0",
+        "1/8"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.0031667389999938678,
+      "reference_seconds": 0.0024457360000269546,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "42/65",
+      "context": [
+        "0",
+        "2/13"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.003244223000024249,
+      "reference_seconds": 0.0022418349999497877,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "31/45",
+      "context": [
+        "0",
+        "1/9"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.0033489570000710955,
+      "reference_seconds": 0.002080467000041608,
+      "iterations": 4
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "11/16",
+      "context": [
+        "0",
+        "9/80"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.004135345999998208,
+      "reference_seconds": 0.002508668000018588,
+      "iterations": 4
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "27/40",
+      "context": [
+        "0",
+        "1/8"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.0035224029999199047,
+      "reference_seconds": 0.0021166810000750047,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "42/65",
+      "context": [
+        "0",
+        "2/13"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.003092298999945342,
+      "reference_seconds": 0.0025648910000199976,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0020756000000119457,
+      "reference_seconds": 0.0013826389999849198,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002483400999949481,
+      "reference_seconds": 0.0014490259999320187,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0023881700000174533,
+      "reference_seconds": 0.001381847000061498,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.003096024999990732,
+      "reference_seconds": 0.0015014939999673516,
+      "iterations": 2
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0019530389999999898,
+      "reference_seconds": 0.001381657000024461,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002417523999952209,
+      "reference_seconds": 0.0014446899999711604,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002708462999976291,
+      "reference_seconds": 0.0014156370000364404,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0031326480000188894,
+      "reference_seconds": 0.0015286930000684151,
+      "iterations": 2
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.001973880000036843,
+      "reference_seconds": 0.0012389569999413652,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0022107600000254024,
+      "reference_seconds": 0.0012830509999730566,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002341241999943122,
+      "reference_seconds": 0.0014336140000068553,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0022872920000054364,
+      "reference_seconds": 0.0013978310000766214,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002892405000011422,
+      "reference_seconds": 0.0014197430000422173,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002274593999914032,
+      "reference_seconds": 0.0015963929999998072,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.003064958999971168,
+      "reference_seconds": 0.0012768520000463468,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002310585999907744,
+      "reference_seconds": 0.0013120539999817993,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0013622179999401851,
+      "reference_seconds": 0.001200019000066277,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0022982379999803015,
+      "reference_seconds": 0.0012946589999955904,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0020123570000123436,
+      "reference_seconds": 0.001175613000100384,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0020156410000709,
+      "reference_seconds": 0.0011400199999798133,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.001364221999892834,
+      "reference_seconds": 0.0013178429999243235,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0019522979999919698,
+      "reference_seconds": 0.001177987000005487,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0023396299999376424,
+      "reference_seconds": 0.0012063179999586282,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0018762759999617629,
+      "reference_seconds": 0.0011453490000121747,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "24/35",
+      "context": [
+        "0",
+        "4/35"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.006707938999966245,
+      "reference_seconds": 0.00809136899999885,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "479/700",
+      "context": [
+        "0",
+        "81/700"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.009319429000015589,
+      "reference_seconds": 0.008439983000016582,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "47/70",
+      "context": [
+        "0",
+        "9/70"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.009111432000054265,
+      "reference_seconds": 0.007880537000005461,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "22/35",
+      "context": [
+        "0",
+        "6/35"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.008979418000080841,
+      "reference_seconds": 0.011114525000039066,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "24/35",
+      "context": [
+        "0",
+        "4/35"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.007857174000037048,
+      "reference_seconds": 0.008965897000052792,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "479/700",
+      "context": [
+        "0",
+        "81/700"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.011326547999942704,
+      "reference_seconds": 0.010052369000050021,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "47/70",
+      "context": [
+        "0",
+        "9/70"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.012426790000063193,
+      "reference_seconds": 0.008068245000004026,
+      "iterations": 4
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": "22/35",
+      "context": [
+        "0",
+        "6/35"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.012611862999960977,
+      "reference_seconds": 0.0087069960000008,
+      "iterations": 4
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0070775140000023384,
+      "reference_seconds": 0.004623065999908249,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0060055129999909695,
+      "reference_seconds": 0.0046307469999646855,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005839078000008158,
+      "reference_seconds": 0.004602315999932216,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.007272822000004453,
+      "reference_seconds": 0.005285512000000381,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0047644249999621024,
+      "reference_seconds": 0.004412334999983614,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005870144000027722,
+      "reference_seconds": 0.00444251900000836,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006756931000040822,
+      "reference_seconds": 0.005014442000060626,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006587511999896378,
+      "reference_seconds": 0.004500135000057526,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0038440469999159177,
+      "reference_seconds": 0.003924465999944005,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.004815098999984002,
+      "reference_seconds": 0.003976813000008406,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.004649274000030346,
+      "reference_seconds": 0.003965665999999146,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.004809910999938438,
+      "reference_seconds": 0.004374157999905037,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0043354209999506566,
+      "reference_seconds": 0.004163227000049119,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005432037999980821,
+      "reference_seconds": 0.004040997000060997,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0050049189999299415,
+      "reference_seconds": 0.0038707960000010644,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005073318999961884,
+      "reference_seconds": 0.004096840999977758,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002558612000029825,
+      "reference_seconds": 0.0029355079999504596,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0030033470000034868,
+      "reference_seconds": 0.0031589969999004097,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002765758000009555,
+      "reference_seconds": 0.0030027269999663986,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0030131920000258106,
+      "reference_seconds": 0.003237001999991662,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0025053330000446294,
+      "reference_seconds": 0.002977750000013657,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0029032899999492656,
+      "reference_seconds": 0.0031835230000751835,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002812756000025729,
+      "reference_seconds": 0.0030054310000195983,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0028107440000439965,
+      "reference_seconds": 0.003645854999945186,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "5/7",
+      "context": [
+        "0",
+        "3/35"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.0031925160000128017,
+      "reference_seconds": 0.0030687140000509316,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "499/700",
+      "context": [
+        "0",
+        "61/700"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.0038529099999777827,
+      "reference_seconds": 0.0035700330000736358,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "7/10",
+      "context": [
+        "0",
+        "1/10"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.0035724059999893143,
+      "reference_seconds": 0.003599586000063937,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "23/35",
+      "context": [
+        "0",
+        "1/7"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.0036533249999592954,
+      "reference_seconds": 0.0036677169999848047,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "5/7",
+      "context": [
+        "0",
+        "3/35"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.002905754000039451,
+      "reference_seconds": 0.002839595999944322,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "499/700",
+      "context": [
+        "0",
+        "61/700"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.003616812000018399,
+      "reference_seconds": 0.003499309000062567,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "7/10",
+      "context": [
+        "0",
+        "1/10"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.0036254139999982726,
+      "reference_seconds": 0.00357370799997625,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "23/35",
+      "context": [
+        "0",
+        "1/7"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.004076038999983211,
+      "reference_seconds": 0.0034233970000059344,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0018403740000394464,
+      "reference_seconds": 0.0019128000000137035,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0025804240000297796,
+      "reference_seconds": 0.0020326769999883254,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002404364999961217,
+      "reference_seconds": 0.001967460000059873,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002316064000069673,
+      "reference_seconds": 0.0024004990000321413,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0028965699999616845,
+      "reference_seconds": 0.0019536699999207485,
+      "iterations": 2
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.003658472999973128,
+      "reference_seconds": 0.0020745979999219344,
+      "iterations": 2
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0034368269999731638,
+      "reference_seconds": 0.0019846760000064023,
+      "iterations": 2
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0036355600000206323,
+      "reference_seconds": 0.0021283180000182256,
+      "iterations": 2
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0017374010000139606,
+      "reference_seconds": 0.0013969699999734075,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002461618999973325,
+      "reference_seconds": 0.0015622529999745893,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002552012000023751,
+      "reference_seconds": 0.001569313000004513,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0023131199999397722,
+      "reference_seconds": 0.0019500549999520445,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.001828865999982554,
+      "reference_seconds": 0.001370039999983419,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0025851210000382707,
+      "reference_seconds": 0.0015095350000819963,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0025477060000866913,
+      "reference_seconds": 0.0014879530000371233,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0024822400000630296,
+      "reference_seconds": 0.0014354969999885725,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0015233959999250146,
+      "reference_seconds": 0.001191266000091673,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0024731370000381503,
+      "reference_seconds": 0.0014581300000600095,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0026000529999237187,
+      "reference_seconds": 0.0013935140000285173,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0023244359999807784,
+      "reference_seconds": 0.0014512989999957426,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.001773764999938976,
+      "reference_seconds": 0.001157465999995111,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0021712709999519575,
+      "reference_seconds": 0.0014050010000801194,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0020834009999362024,
+      "reference_seconds": 0.0013523339999892414,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0020172540000658046,
+      "reference_seconds": 0.0013244529999383303,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "19/30",
+      "context": [
+        "0",
+        "1/6"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.008894291999922643,
+      "reference_seconds": 0.011130518999948436,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "227/360",
+      "context": [
+        "0",
+        "61/360"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.01133179700002529,
+      "reference_seconds": 0.014152954999985923,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "109/180",
+      "context": [
+        "0",
+        "7/36"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.01051128599999629,
+      "reference_seconds": 0.01336817800006429,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "47/90",
+      "context": [
+        "0",
+        "5/18"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.010756187000083628,
+      "reference_seconds": 0.015596603000062714,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "19/30",
+      "context": [
+        "0",
+        "1/6"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.008688178999932461,
+      "reference_seconds": 0.010794664000059129,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "227/360",
+      "context": [
+        "0",
+        "61/360"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.010847200999933193,
+      "reference_seconds": 0.014183590000016011,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "109/180",
+      "context": [
+        "0",
+        "7/36"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.010630072000026303,
+      "reference_seconds": 0.013299656999947729,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "167/290",
+      "context": [
+        "7/290",
+        "1/5"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.010869745000036346,
+      "reference_seconds": 0.019939875999966716,
+      "iterations": 3
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.010574851000001217,
+      "reference_seconds": 0.0051698720000104,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006827936000036061,
+      "reference_seconds": 0.005468551999911142,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006935855000051561,
+      "reference_seconds": 0.006831160000047021,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.01117573600004107,
+      "reference_seconds": 0.009978760999956648,
+      "iterations": 2
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006232488999899033,
+      "reference_seconds": 0.004736231999913798,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0073199920000206475,
+      "reference_seconds": 0.006391591999999946,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.007233043999917754,
+      "reference_seconds": 0.006939240000065183,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.01005125799997586,
+      "reference_seconds": 0.009150088999945183,
+      "iterations": 2
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005252874000007068,
+      "reference_seconds": 0.003732944000034877,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0062172959999315935,
+      "reference_seconds": 0.004706567999960498,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.007231772000068304,
+      "reference_seconds": 0.004326719000005141,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006386905999988812,
+      "reference_seconds": 0.0048264650000646725,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005405948999964494,
+      "reference_seconds": 0.004407197000091401,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0064112510000313705,
+      "reference_seconds": 0.004520813999988604,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005892626999980166,
+      "reference_seconds": 0.004276284000070518,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0060701390000303945,
+      "reference_seconds": 0.004484049999973649,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.003265403000000333,
+      "reference_seconds": 0.0034644470000557703,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006226298999990831,
+      "reference_seconds": 0.0042436159999397205,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005788514000073519,
+      "reference_seconds": 0.004003420999993068,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005062614000053145,
+      "reference_seconds": 0.004143958999975439,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.003240566999920702,
+      "reference_seconds": 0.0036534860000756453,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0060761979999597315,
+      "reference_seconds": 0.004807958000014878,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005687895000050958,
+      "reference_seconds": 0.0042313080000440095,
+      "iterations": 1
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.004955856000037784,
+      "reference_seconds": 0.004201493999971717,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "43/60",
+      "context": [
+        "0",
+        "1/12"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.003386641999895801,
+      "reference_seconds": 0.006078460999901836,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "103/144",
+      "context": [
+        "0",
+        "61/720"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.003947879999941506,
+      "reference_seconds": 0.005959796000070128,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "253/360",
+      "context": [
+        "0",
+        "7/72"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.003337180000016815,
+      "reference_seconds": 0.005503633999978774,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "119/180",
+      "context": [
+        "0",
+        "5/36"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.0031645749999142936,
+      "reference_seconds": 0.005690059000016845,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "43/60",
+      "context": [
+        "0",
+        "1/12"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.003788435000046775,
+      "reference_seconds": 0.005716016999940621,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "103/144",
+      "context": [
+        "0",
+        "61/720"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.005444005999947876,
+      "reference_seconds": 0.00679695000007996,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "253/360",
+      "context": [
+        "0",
+        "7/72"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.004705317000002651,
+      "reference_seconds": 0.005720673000041643,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "119/180",
+      "context": [
+        "0",
+        "5/36"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.004721180000046843,
+      "reference_seconds": 0.005518025000014859,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.00265214000000924,
+      "reference_seconds": 0.0016031540000085442,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0032503520000091157,
+      "reference_seconds": 0.0021195850000594874,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0031512960000554813,
+      "reference_seconds": 0.0016639630000554462,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002889199000037479,
+      "reference_seconds": 0.0014921800000138319,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0027970830000185742,
+      "reference_seconds": 0.0015111669999896549,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0034173279999549777,
+      "reference_seconds": 0.0014732220000723828,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.004462968999973782,
+      "reference_seconds": 0.0017418879999695491,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.004242584999929022,
+      "reference_seconds": 0.0015107870000292678,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002496110000038243,
+      "reference_seconds": 0.001243984000097953,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0029623980000224037,
+      "reference_seconds": 0.0011723190000338946,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002813247000062802,
+      "reference_seconds": 0.0012564520000069024,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0029273250000869666,
+      "reference_seconds": 0.0012713739999981044,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0025770690000399554,
+      "reference_seconds": 0.001470777999998063,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002667301999963456,
+      "reference_seconds": 0.0011999690000266128,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002515928999969219,
+      "reference_seconds": 0.0012683100000003833,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002782012000011491,
+      "reference_seconds": 0.0012330480000173338,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.001914662999979555,
+      "reference_seconds": 0.0010838379999995595,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002759899000011501,
+      "reference_seconds": 0.0011721579999175447,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002393900000015492,
+      "reference_seconds": 0.0011496449999413016,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002252331000022423,
+      "reference_seconds": 0.0012138189999859605,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002000238999926296,
+      "reference_seconds": 0.0010733829999480804,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0025936340000498603,
+      "reference_seconds": 0.0012056169999823396,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002210188999924867,
+      "reference_seconds": 0.0011201410000012402,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0020966409999800817,
+      "reference_seconds": 0.0010836980000021867,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "19/30",
+      "context": [
+        "0",
+        "1/6"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.006965268999920227,
+      "reference_seconds": 0.020225155999924027,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "227/360",
+      "context": [
+        "0",
+        "61/360"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.008362589000057596,
+      "reference_seconds": 0.02190803699988919,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "109/180",
+      "context": [
+        "0",
+        "7/36"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.007422141999995802,
+      "reference_seconds": 0.022157104000029904,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "47/90",
+      "context": [
+        "0",
+        "5/18"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.008900191000066116,
+      "reference_seconds": 0.020811610999999175,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "19/30",
+      "context": [
+        "0",
+        "1/6"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.006632658000057745,
+      "reference_seconds": 0.020207820999985415,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "227/360",
+      "context": [
+        "0",
+        "61/360"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.008434154000042327,
+      "reference_seconds": 0.022439221000013276,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "109/180",
+      "context": [
+        "0",
+        "7/36"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.008414294000090194,
+      "reference_seconds": 0.020384992000003876,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": "128/225",
+      "context": [
+        "7/225",
+        "1/5"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.008437127999968652,
+      "reference_seconds": 0.02087221200008571,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005338380000011966,
+      "reference_seconds": 0.004307288999939374,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006643154000016693,
+      "reference_seconds": 0.004513923999979852,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006726036000031854,
+      "reference_seconds": 0.004403401999979906,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.007531482999979744,
+      "reference_seconds": 0.004778405000024577,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006063708999931805,
+      "reference_seconds": 0.004439864999994825,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.007087239000043155,
+      "reference_seconds": 0.004940122999983032,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006931528999984948,
+      "reference_seconds": 0.004519402000028094,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.008165068000039355,
+      "reference_seconds": 0.004998489000058726,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.004940593000014815,
+      "reference_seconds": 0.003633877000083885,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006461064000063743,
+      "reference_seconds": 0.00407115200005137,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005946346000087033,
+      "reference_seconds": 0.0038808210000524923,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0059807369999589355,
+      "reference_seconds": 0.0037967869999420145,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005441803000053369,
+      "reference_seconds": 0.003964865000057216,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006275992000041697,
+      "reference_seconds": 0.0038860189999923023,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006112161000032756,
+      "reference_seconds": 0.0037375699999984136,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0068042919999697915,
+      "reference_seconds": 0.004182936000006521,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.003553018000047814,
+      "reference_seconds": 0.0035567429999900924,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0042633749999367865,
+      "reference_seconds": 0.00402201999997942,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0041710189999548675,
+      "reference_seconds": 0.0036728239999774814,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0049740730000849,
+      "reference_seconds": 0.0036023799999611583,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0034548929999118627,
+      "reference_seconds": 0.003291483000111839,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.004238387999976112,
+      "reference_seconds": 0.003371810999965419,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.00394909200008442,
+      "reference_seconds": 0.0033030299999836643,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.004666420000035032,
+      "reference_seconds": 0.003501592000020537,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "5/7",
+      "context": [
+        "0",
+        "3/35"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.004410491999919941,
+      "reference_seconds": 0.012416935000032936,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "499/700",
+      "context": [
+        "0",
+        "61/700"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.004955715999926724,
+      "reference_seconds": 0.014259572000014487,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "7/10",
+      "context": [
+        "0",
+        "1/10"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.005230310999991161,
+      "reference_seconds": 0.01288734900003874,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "23/35",
+      "context": [
+        "0",
+        "1/7"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.005096373000014864,
+      "reference_seconds": 0.013429618999907689,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "5/7",
+      "context": [
+        "0",
+        "3/35"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.00453103999996074,
+      "reference_seconds": 0.013620359000015014,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "499/700",
+      "context": [
+        "0",
+        "61/700"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.005417888000010862,
+      "reference_seconds": 0.01415665000001809,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "7/10",
+      "context": [
+        "0",
+        "1/10"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.005386860999919918,
+      "reference_seconds": 0.013323953000053734,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "23/35",
+      "context": [
+        "0",
+        "1/7"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.00489661899996463,
+      "reference_seconds": 0.012813110000024608,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0022567670000626094,
+      "reference_seconds": 0.002996387999928629,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0027446459999964645,
+      "reference_seconds": 0.00314881199994943,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002842431000090073,
+      "reference_seconds": 0.0030706769999824246,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002630668000051628,
+      "reference_seconds": 0.003811239000015121,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0022338429999990694,
+      "reference_seconds": 0.003618052999968313,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.003313194999918778,
+      "reference_seconds": 0.0031778449999819713,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.003362756999990779,
+      "reference_seconds": 0.0031168550000302275,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0028671970000004876,
+      "reference_seconds": 0.003191925999999512,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0022011049999264287,
+      "reference_seconds": 0.0007871400000567519,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0029956769999444077,
+      "reference_seconds": 0.0008858559999680438,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002996977999941919,
+      "reference_seconds": 0.0008607789999359738,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.00280393399998502,
+      "reference_seconds": 0.0007408019999957105,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0025538749999896027,
+      "reference_seconds": 0.0011060509999651913,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0032768609999038745,
+      "reference_seconds": 0.0008024829999158101,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0032800449999967896,
+      "reference_seconds": 0.0008660569999392465,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0032309830000940565,
+      "reference_seconds": 0.0007667200000014418,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002369744000020546,
+      "reference_seconds": 0.0005484880000494741,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.003489344000058736,
+      "reference_seconds": 0.0007388289999425979,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.00364677599998231,
+      "reference_seconds": 0.0005767800000739953,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0029599739999639496,
+      "reference_seconds": 0.001076156999943123,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.001791741000033653,
+      "reference_seconds": 0.0005501910000020871,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0025263239999731013,
+      "reference_seconds": 0.0005555989999947997,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.002601375000040207,
+      "reference_seconds": 0.0005445830000780916,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0025408459999880506,
+      "reference_seconds": 0.0008300540000618639,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "19/30",
+      "context": [
+        "0",
+        "1/6"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.009797794999940379,
+      "reference_seconds": 0.0667603599999893,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "227/360",
+      "context": [
+        "0",
+        "61/360"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.012606334999986757,
+      "reference_seconds": 0.06081615799996598,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "109/180",
+      "context": [
+        "0",
+        "7/36"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.014234304000069642,
+      "reference_seconds": 0.05757277600002908,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "47/90",
+      "context": [
+        "0",
+        "5/18"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.01407920600001944,
+      "reference_seconds": 0.05210512500002551,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "19/30",
+      "context": [
+        "0",
+        "1/6"
+      ],
+      "regret": "0",
+      "cg_seconds": 0.009813828000005742,
+      "reference_seconds": 0.05085787600000913,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "227/360",
+      "context": [
+        "0",
+        "61/360"
+      ],
+      "regret": "1/20",
+      "cg_seconds": 0.01320492699994702,
+      "reference_seconds": 0.06111269400003039,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "109/180",
+      "context": [
+        "0",
+        "7/36"
+      ],
+      "regret": "1/2",
+      "cg_seconds": 0.013856657999895106,
+      "reference_seconds": 0.058207250999998905,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": "197/340",
+      "context": [
+        "7/340",
+        "1/5"
+      ],
+      "regret": "2",
+      "cg_seconds": 0.014433848999942711,
+      "reference_seconds": 0.05038431900004525,
+      "iterations": 3
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0057195409999621916,
+      "reference_seconds": 0.015500922999990507,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006466832999990402,
+      "reference_seconds": 0.01594931300007829,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0065813920000437065,
+      "reference_seconds": 0.019083693999959905,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.010758089999967524,
+      "reference_seconds": 0.02562730099998589,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0054030249999641455,
+      "reference_seconds": 0.015317141000082302,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006506292000040048,
+      "reference_seconds": 0.015787125000088054,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006740517000025648,
+      "reference_seconds": 0.01960479199999554,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.011614602000008745,
+      "reference_seconds": 0.025822058000017023,
+      "iterations": 2
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.00499898900000062,
+      "reference_seconds": 0.0024196370000026945,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005974287000071854,
+      "reference_seconds": 0.0023747699999603356,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.00592205999998896,
+      "reference_seconds": 0.0024631109999972978,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006526611000026605,
+      "reference_seconds": 0.003214528000057726,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005362726000043949,
+      "reference_seconds": 0.0023632639999959792,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006356440999979895,
+      "reference_seconds": 0.0024112039999408807,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.009035099999891827,
+      "reference_seconds": 0.00260205600000063,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.006536225999980161,
+      "reference_seconds": 0.0031903730000522046,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.003947619999962626,
+      "reference_seconds": 0.001579758999923797,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005215219000092475,
+      "reference_seconds": 0.0017822869999690738,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005456332999983715,
+      "reference_seconds": 0.0017439309999645047,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "1/5",
+        "3/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0052164009999842165,
+      "reference_seconds": 0.0020155610000074375,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "0",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.0039110760000085065,
+      "reference_seconds": 0.001639776999923015,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/20",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.005219294999960766,
+      "reference_seconds": 0.002162497999961488,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "1/2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.00564733500004877,
+      "reference_seconds": 0.0017877850000331819,
+      "iterations": 1
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "epsilon": "2",
+      "z0": [
+        "3/5",
+        "1/5"
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": null,
+      "context": null,
+      "regret": null,
+      "cg_seconds": 0.00473250699997152,
+      "reference_seconds": 0.0018958050000037474,
+      "iterations": 1
+    }
+  ],
+  "setups": [
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "seconds": 0.01305110999999215
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "seconds": 0.013197966999996424
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "seconds": 0.011103999999932057
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "seconds": 0.012410385999942264
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "seconds": 0.01647754200007512
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "seconds": 0.01749030500002391
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "seconds": 0.017355155000018385
+    },
+    {
+      "n": 4,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "seconds": 0.015968010000051436
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "seconds": 0.010802035000097021
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "seconds": 0.009891072000073109
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "seconds": 0.01036055299994132
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "seconds": 0.011154393999959211
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "seconds": 0.016494926999939707
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "seconds": 0.017439248999949086
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "seconds": 0.018550989000004847
+    },
+    {
+      "n": 4,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "seconds": 0.0177775180000026
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "0",
+      "seconds": 0.06057028600002923
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/10",
+      "seconds": 0.05759487900002114
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "3/10",
+      "seconds": 0.059080388999973366
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 3,
+      "r": "1/2",
+      "seconds": 0.15635463399996752
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "0",
+      "seconds": 0.08656023000003188
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/10",
+      "seconds": 0.08444711499998903
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "3/10",
+      "seconds": 0.08265188799998668
+    },
+    {
+      "n": 6,
+      "seed": 6,
+      "S": 4,
+      "r": "1/2",
+      "seconds": 0.08858903099996951
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "0",
+      "seconds": 0.05400012899997364
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/10",
+      "seconds": 0.053584485999977005
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "3/10",
+      "seconds": 0.05496748599989587
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 3,
+      "r": "1/2",
+      "seconds": 0.04917505699995672
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "0",
+      "seconds": 0.09374077699999361
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/10",
+      "seconds": 0.07736265099993034
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "3/10",
+      "seconds": 0.07126503299991782
+    },
+    {
+      "n": 6,
+      "seed": 7,
+      "S": 4,
+      "r": "1/2",
+      "seconds": 0.07663263400002052
+    }
+  ]
+}

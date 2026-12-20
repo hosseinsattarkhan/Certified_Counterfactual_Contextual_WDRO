@@ -1,0 +1,1 @@
+32 recourse comparisons; max error 0; 7 forward comparisons; 48 exact rational inverse sensitivity cases; feasible 48. Synthetic case, not external data.

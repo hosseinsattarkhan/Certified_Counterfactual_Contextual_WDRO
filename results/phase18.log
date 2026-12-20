@@ -1,0 +1,2 @@
+fixed {'lp_calls': 1070, 'comparisons': 1448, 'training_lp': 0, 'seconds': 1.2036576949999755} feasible 7
+learned {'lp_calls': 1036, 'comparisons': 1376, 'training_lp': 184, 'seconds': 1.776404934000027} feasible 7

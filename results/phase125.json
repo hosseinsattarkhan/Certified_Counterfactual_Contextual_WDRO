@@ -1,0 +1,770 @@
+[
+  {
+    "n": 4,
+    "seed": 0,
+    "S": 3,
+    "target": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "branch_minima": [
+      null,
+      null,
+      "419/560",
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.05178571428571388
+      ],
+      "distance": 0.7482142857142862,
+      "inverse_relaxation_objective": 0.7482142857142862,
+      "forward_lower_bound": 39.520535714285685,
+      "forward_upper_bound": 39.52053571428568,
+      "target_value": 39.570535714285676,
+      "regret_upper": 0.04999999999999005,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "419/560",
+    "exact_context": [
+      "0",
+      "29/560"
+    ],
+    "exact_regret": "1/20",
+    "numerical_regret_exact": "312499999999929/6250000000000000",
+    "numerical_strict_valid": true
+  },
+  {
+    "n": 4,
+    "seed": 0,
+    "S": 3,
+    "target": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "branch_minima": [
+      null,
+      null,
+      "419/560",
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.05178571428571388
+      ],
+      "distance": 0.7482142857142862,
+      "inverse_relaxation_objective": 0.7482142857142862,
+      "forward_lower_bound": 39.520535714285685,
+      "forward_upper_bound": 39.52053571428568,
+      "target_value": 39.570535714285676,
+      "regret_upper": 0.04999999999999005,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "419/560",
+    "exact_context": [
+      "0",
+      "29/560"
+    ],
+    "exact_regret": "1/20",
+    "numerical_regret_exact": "312499999999929/6250000000000000",
+    "numerical_strict_valid": true
+  },
+  {
+    "n": 4,
+    "seed": 0,
+    "S": 4,
+    "target": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "branch_minima": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "156/215",
+      null,
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.07441860465116253
+      ],
+      "distance": 0.7255813953488375,
+      "inverse_relaxation_objective": 0.7255813953488375,
+      "forward_lower_bound": 36.547674418604636,
+      "forward_upper_bound": 36.54767441860464,
+      "target_value": 36.59767441860464,
+      "regret_upper": 0.05000000000000426,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "156/215",
+    "exact_context": [
+      "0",
+      "16/215"
+    ],
+    "exact_regret": "1/20",
+    "numerical_regret_exact": "9999999999998879/200000000000000000",
+    "numerical_strict_valid": true
+  },
+  {
+    "n": 4,
+    "seed": 0,
+    "S": 4,
+    "target": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "branch_minima": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "156/215",
+      null,
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.07441860465116253
+      ],
+      "distance": 0.7255813953488375,
+      "inverse_relaxation_objective": 0.7255813953488375,
+      "forward_lower_bound": 36.547674418604636,
+      "forward_upper_bound": 36.54767441860464,
+      "target_value": 36.59767441860464,
+      "regret_upper": 0.05000000000000426,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "156/215",
+    "exact_context": [
+      "0",
+      "16/215"
+    ],
+    "exact_regret": "1/20",
+    "numerical_regret_exact": "9999999999998879/200000000000000000",
+    "numerical_strict_valid": true
+  },
+  {
+    "n": 4,
+    "seed": 1,
+    "S": 3,
+    "target": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "branch_minima": [
+      null,
+      null,
+      "101/200",
+      "17/160"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.09375,
+        0.6
+      ],
+      "distance": 0.10625000000000001,
+      "inverse_relaxation_objective": 0.10625000000000001,
+      "forward_lower_bound": 38.6375,
+      "forward_upper_bound": 38.6375,
+      "target_value": 38.6875,
+      "regret_upper": 0.04999999999999716,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "17/160",
+    "exact_context": [
+      "3/32",
+      "3/5"
+    ],
+    "exact_regret": "1/20",
+    "numerical_regret_exact": "1/20",
+    "numerical_strict_valid": true
+  },
+  {
+    "n": 4,
+    "seed": 1,
+    "S": 3,
+    "target": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "branch_minima": [
+      null,
+      null,
+      "81/160",
+      "81/160"
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.09375000000000007,
+        0.2
+      ],
+      "distance": 0.5062499999999999,
+      "inverse_relaxation_objective": 0.5062499999999999,
+      "forward_lower_bound": 34.6375,
+      "forward_upper_bound": 34.6375,
+      "target_value": 34.6875,
+      "regret_upper": 0.04999999999999716,
+      "residual": 1.7763568394002505e-15,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "81/160",
+    "exact_context": [
+      "3/32",
+      "1/5"
+    ],
+    "exact_regret": "1/20",
+    "numerical_regret_exact": "625000000000021/12500000000000000",
+    "numerical_strict_valid": false
+  },
+  {
+    "n": 4,
+    "seed": 1,
+    "S": 4,
+    "target": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "branch_minima": [
+      "126/115",
+      "71/65",
+      "38/35",
+      "57/130",
+      "2/5",
+      "0",
+      null,
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.2,
+        0.6
+      ],
+      "distance": 0.0,
+      "inverse_relaxation_objective": 0.0,
+      "forward_lower_bound": 32.05,
+      "forward_upper_bound": 32.05,
+      "target_value": 32.05,
+      "regret_upper": 0.0,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "0",
+    "exact_context": [
+      "1/5",
+      "3/5"
+    ],
+    "exact_regret": "0",
+    "numerical_regret_exact": "0",
+    "numerical_strict_valid": true
+  },
+  {
+    "n": 4,
+    "seed": 1,
+    "S": 4,
+    "target": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "branch_minima": [
+      "34/115",
+      "19/65",
+      "2/7",
+      "1/26",
+      "0",
+      "0",
+      null,
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.6,
+        0.2
+      ],
+      "distance": 0.0,
+      "inverse_relaxation_objective": 0.0,
+      "forward_lower_bound": 41.25,
+      "forward_upper_bound": 41.25,
+      "target_value": 41.25,
+      "regret_upper": 0.0,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "0",
+    "exact_context": [
+      "3/5",
+      "1/5"
+    ],
+    "exact_regret": "0",
+    "numerical_regret_exact": "0",
+    "numerical_strict_valid": true
+  },
+  {
+    "n": 6,
+    "seed": 0,
+    "S": 3,
+    "target": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "branch_minima": [
+      null,
+      null,
+      "419/560",
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.05178571428571426
+      ],
+      "distance": 0.7482142857142857,
+      "inverse_relaxation_objective": 0.7482142857142857,
+      "forward_lower_bound": 33.56785714285714,
+      "forward_upper_bound": 33.56785714285714,
+      "target_value": 33.61785714285715,
+      "regret_upper": 0.05000000000000426,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "419/560",
+    "exact_context": [
+      "0",
+      "29/560"
+    ],
+    "exact_regret": "1/20",
+    "numerical_regret_exact": "624999999999991/12500000000000000",
+    "numerical_strict_valid": true
+  },
+  {
+    "n": 6,
+    "seed": 0,
+    "S": 3,
+    "target": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "branch_minima": [
+      null,
+      null,
+      "419/560",
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.05178571428571426
+      ],
+      "distance": 0.7482142857142857,
+      "inverse_relaxation_objective": 0.7482142857142857,
+      "forward_lower_bound": 33.56785714285714,
+      "forward_upper_bound": 33.56785714285714,
+      "target_value": 33.61785714285715,
+      "regret_upper": 0.05000000000000426,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "419/560",
+    "exact_context": [
+      "0",
+      "29/560"
+    ],
+    "exact_regret": "1/20",
+    "numerical_regret_exact": "624999999999991/12500000000000000",
+    "numerical_strict_valid": true
+  },
+  {
+    "n": 6,
+    "seed": 0,
+    "S": 4,
+    "target": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "branch_minima": [
+      "43/40",
+      "143/180",
+      "87/110",
+      "229/290",
+      "71/90",
+      "16/55",
+      "0",
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.2,
+        0.6
+      ],
+      "distance": 0.0,
+      "inverse_relaxation_objective": 0.0,
+      "forward_lower_bound": 39.6,
+      "forward_upper_bound": 39.6,
+      "target_value": 39.6,
+      "regret_upper": 0.0,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "0",
+    "exact_context": [
+      "1/5",
+      "3/5"
+    ],
+    "exact_regret": "0",
+    "numerical_regret_exact": "0",
+    "numerical_strict_valid": true
+  },
+  {
+    "n": 6,
+    "seed": 0,
+    "S": 4,
+    "target": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "branch_minima": [
+      "11/40",
+      "37/250",
+      "8/55",
+      "18/125",
+      "1/7",
+      "0",
+      "1/11",
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.6,
+        0.2
+      ],
+      "distance": 0.0,
+      "inverse_relaxation_objective": 0.0,
+      "forward_lower_bound": 47.85,
+      "forward_upper_bound": 47.85,
+      "target_value": 47.85,
+      "regret_upper": 0.0,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "0",
+    "exact_context": [
+      "3/5",
+      "1/5"
+    ],
+    "exact_regret": "0",
+    "numerical_regret_exact": "0",
+    "numerical_strict_valid": true
+  },
+  {
+    "n": 6,
+    "seed": 1,
+    "S": 3,
+    "target": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "branch_minima": [
+      null,
+      null,
+      "329/430",
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.03488372093023256
+      ],
+      "distance": 0.7651162790697674,
+      "inverse_relaxation_objective": 0.7651162790697674,
+      "forward_lower_bound": 27.046511627906977,
+      "forward_upper_bound": 27.046511627906977,
+      "target_value": 27.096511627906978,
+      "regret_upper": 0.05000000000000071,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "329/430",
+    "exact_context": [
+      "0",
+      "3/86"
+    ],
+    "exact_regret": "1/20",
+    "numerical_regret_exact": "1250000000000001/25000000000000000",
+    "numerical_strict_valid": false
+  },
+  {
+    "n": 6,
+    "seed": 1,
+    "S": 3,
+    "target": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "branch_minima": [
+      null,
+      null,
+      "329/430",
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.03488372093023256
+      ],
+      "distance": 0.7651162790697674,
+      "inverse_relaxation_objective": 0.7651162790697674,
+      "forward_lower_bound": 27.046511627906977,
+      "forward_upper_bound": 27.046511627906977,
+      "target_value": 27.096511627906978,
+      "regret_upper": 0.05000000000000071,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "329/430",
+    "exact_context": [
+      "0",
+      "3/86"
+    ],
+    "exact_regret": "1/20",
+    "numerical_regret_exact": "1250000000000001/25000000000000000",
+    "numerical_strict_valid": false
+  },
+  {
+    "n": 6,
+    "seed": 1,
+    "S": 4,
+    "target": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "branch_minima": [
+      null,
+      null,
+      null,
+      "643/860",
+      null,
+      null,
+      null,
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.05232558139534909
+      ],
+      "distance": 0.7476744186046509,
+      "inverse_relaxation_objective": 0.7476744186046509,
+      "forward_lower_bound": 23.053488372093025,
+      "forward_upper_bound": 23.053488372093028,
+      "target_value": 23.10348837209303,
+      "regret_upper": 0.05000000000000426,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "643/860",
+    "exact_context": [
+      "0",
+      "9/172"
+    ],
+    "exact_regret": "1/20",
+    "numerical_regret_exact": "15000000000001087/300000000000000000",
+    "numerical_strict_valid": false
+  },
+  {
+    "n": 6,
+    "seed": 1,
+    "S": 4,
+    "target": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "branch_minima": [
+      null,
+      null,
+      null,
+      "643/860",
+      null,
+      null,
+      null,
+      null
+    ],
+    "numerical": {
+      "status": "numerical_candidate",
+      "context": [
+        0.0,
+        0.05232558139534909
+      ],
+      "distance": 0.7476744186046509,
+      "inverse_relaxation_objective": 0.7476744186046509,
+      "forward_lower_bound": 23.053488372093025,
+      "forward_upper_bound": 23.053488372093028,
+      "target_value": 23.10348837209303,
+      "regret_upper": 0.05000000000000426,
+      "residual": 0.0,
+      "epsilon": 0.05,
+      "passes_regret": true
+    },
+    "exact_distance": "643/860",
+    "exact_context": [
+      "0",
+      "9/172"
+    ],
+    "exact_regret": "1/20",
+    "numerical_regret_exact": "15000000000001087/300000000000000000",
+    "numerical_strict_valid": false
+  }
+]

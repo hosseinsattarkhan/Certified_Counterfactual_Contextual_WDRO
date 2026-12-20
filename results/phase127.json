@@ -1,0 +1,2820 @@
+[
+  {
+    "n": 4,
+    "seed": 4,
+    "S": 3,
+    "epsilon": "0",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "feasible": true,
+    "distance": "0",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "active": 1
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.0014824439999756578,
+    "reference_seconds": 0.006750696999972661
+  },
+  {
+    "n": 4,
+    "seed": 4,
+    "S": 3,
+    "epsilon": "1/20",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "feasible": true,
+    "distance": "0",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "active": 1
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.0017081969999708235,
+    "reference_seconds": 0.0070799310000211335
+  },
+  {
+    "n": 4,
+    "seed": 4,
+    "S": 3,
+    "epsilon": "0",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "feasible": true,
+    "distance": "0",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "active": 1
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.0014014950000387216,
+    "reference_seconds": 0.006273002999989785
+  },
+  {
+    "n": 4,
+    "seed": 4,
+    "S": 3,
+    "epsilon": "1/20",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "feasible": true,
+    "distance": "0",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "active": 1
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.0017642789999854358,
+    "reference_seconds": 0.007633105999957479
+  },
+  {
+    "n": 4,
+    "seed": 4,
+    "S": 4,
+    "epsilon": "0",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "feasible": true,
+    "distance": "63/80",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "74/5",
+        "rival": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "63/80",
+        "context": [
+          "0",
+          "1/80"
+        ],
+        "regret": "0",
+        "rival": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.005576085999962288,
+    "reference_seconds": 0.009264110000003711
+  },
+  {
+    "n": 4,
+    "seed": 4,
+    "S": 4,
+    "epsilon": "1/20",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "feasible": true,
+    "distance": "251/320",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "74/5",
+        "rival": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "251/320",
+        "context": [
+          "0",
+          "1/64"
+        ],
+        "regret": "1/20",
+        "rival": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.007444689000010385,
+    "reference_seconds": 0.011914434000004803
+  },
+  {
+    "n": 4,
+    "seed": 4,
+    "S": 4,
+    "epsilon": "0",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "feasible": true,
+    "distance": "63/80",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "683/20",
+        "rival": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "active": 1
+      },
+      {
+        "distance": "757/1070",
+        "context": [
+          "0",
+          "99/1070"
+        ],
+        "regret": "137/107",
+        "rival": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "active": 2
+      },
+      {
+        "distance": "63/80",
+        "context": [
+          "0",
+          "1/80"
+        ],
+        "regret": "0",
+        "rival": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "active": 3
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.008383481999999276,
+    "reference_seconds": 0.010018340999977227
+  },
+  {
+    "n": 4,
+    "seed": 4,
+    "S": 4,
+    "epsilon": "1/20",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "feasible": true,
+    "distance": "251/320",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "683/20",
+        "rival": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "active": 1
+      },
+      {
+        "distance": "377/535",
+        "context": [
+          "0",
+          "51/535"
+        ],
+        "regret": "709/535",
+        "rival": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "active": 2
+      },
+      {
+        "distance": "251/320",
+        "context": [
+          "0",
+          "1/64"
+        ],
+        "regret": "1/20",
+        "rival": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "active": 3
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.010575672000015857,
+    "reference_seconds": 0.01122649100000217
+  },
+  {
+    "n": 4,
+    "seed": 5,
+    "S": 3,
+    "epsilon": "0",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "3/70",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "3/5",
+        "rival": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "3/70",
+        "context": [
+          "11/70",
+          "3/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.003284188999998605,
+    "reference_seconds": 0.006188317999999526
+  },
+  {
+    "n": 4,
+    "seed": 5,
+    "S": 3,
+    "epsilon": "1/20",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "11/280",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "3/5",
+        "rival": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "11/280",
+        "context": [
+          "9/56",
+          "3/5"
+        ],
+        "regret": "1/20",
+        "rival": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.0031910110000126224,
+    "reference_seconds": 0.006359989999964455
+  },
+  {
+    "n": 4,
+    "seed": 5,
+    "S": 3,
+    "epsilon": "0",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "31/70",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "31/5",
+        "rival": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "31/70",
+        "context": [
+          "11/70",
+          "1/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.0023351010000283168,
+    "reference_seconds": 0.005965840000044409
+  },
+  {
+    "n": 4,
+    "seed": 5,
+    "S": 3,
+    "epsilon": "1/20",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "123/280",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "31/5",
+        "rival": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "123/280",
+        "context": [
+          "9/56",
+          "1/5"
+        ],
+        "regret": "1/20",
+        "rival": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.003563600999996197,
+    "reference_seconds": 0.008408669999994345
+  },
+  {
+    "n": 4,
+    "seed": 5,
+    "S": 4,
+    "epsilon": "0",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "0",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "active": 1
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.003129850999982864,
+    "reference_seconds": 0.02157859300001519
+  },
+  {
+    "n": 4,
+    "seed": 5,
+    "S": 4,
+    "epsilon": "1/20",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "0",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "active": 1
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.006027221000010741,
+    "reference_seconds": 0.027301255999987006
+  },
+  {
+    "n": 4,
+    "seed": 5,
+    "S": 4,
+    "epsilon": "0",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "0",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "active": 1
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.00312314199999264,
+    "reference_seconds": 0.02403966899998977
+  },
+  {
+    "n": 4,
+    "seed": 5,
+    "S": 4,
+    "epsilon": "1/20",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "0",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "active": 1
+      }
+    ],
+    "decisions": 16,
+    "cg_seconds": 0.003932013999985884,
+    "reference_seconds": 0.02438346700000693
+  },
+  {
+    "n": 6,
+    "seed": 4,
+    "S": 3,
+    "epsilon": "0",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "4/25",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "4",
+        "rival": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "4/25",
+        "context": [
+          "1/25",
+          "3/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.0032862919999843143,
+    "reference_seconds": 0.01758388799999011
+  },
+  {
+    "n": 6,
+    "seed": 4,
+    "S": 3,
+    "epsilon": "1/20",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "79/500",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "4",
+        "rival": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "79/500",
+        "context": [
+          "21/500",
+          "3/5"
+        ],
+        "regret": "1/20",
+        "rival": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.004116624999994656,
+    "reference_seconds": 0.024840409999967505
+  },
+  {
+    "n": 6,
+    "seed": 4,
+    "S": 3,
+    "epsilon": "0",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "48/85",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "14",
+        "rival": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "14/25",
+        "context": [
+          "1/25",
+          "1/5"
+        ],
+        "regret": "2/25",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      },
+      {
+        "distance": "48/85",
+        "context": [
+          "3/85",
+          "1/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "active": 3
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.006915971000012178,
+    "reference_seconds": 0.023942787000009957
+  },
+  {
+    "n": 6,
+    "seed": 4,
+    "S": 3,
+    "epsilon": "1/20",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "191/340",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "14",
+        "rival": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "279/500",
+        "context": [
+          "21/500",
+          "1/5"
+        ],
+        "regret": "57/500",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      },
+      {
+        "distance": "191/340",
+        "context": [
+          "13/340",
+          "1/5"
+        ],
+        "regret": "1/20",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 3
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.007526079000001573,
+    "reference_seconds": 0.020901676000050884
+  },
+  {
+    "n": 6,
+    "seed": 4,
+    "S": 4,
+    "epsilon": "0",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "4/5",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "53/5",
+        "rival": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "4/5",
+        "context": [
+          "0",
+          "0"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.005976755999995476,
+    "reference_seconds": 0.0611016569999947
+  },
+  {
+    "n": 6,
+    "seed": 4,
+    "S": 4,
+    "epsilon": "1/20",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "637/800",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "53/5",
+        "rival": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "637/800",
+        "context": [
+          "0",
+          "3/800"
+        ],
+        "regret": "1/20",
+        "rival": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.008229665999976987,
+    "reference_seconds": 0.05672732199997199
+  },
+  {
+    "n": 6,
+    "seed": 4,
+    "S": 4,
+    "epsilon": "0",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "4/5",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "259/10",
+        "rival": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "4/5",
+        "context": [
+          "0",
+          "0"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.006410544999994272,
+    "reference_seconds": 0.05304488699999865
+  },
+  {
+    "n": 6,
+    "seed": 4,
+    "S": 4,
+    "epsilon": "1/20",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "637/800",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "259/10",
+        "rival": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "637/800",
+        "context": [
+          "0",
+          "3/800"
+        ],
+        "regret": "1/20",
+        "rival": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.0077761570000234315,
+    "reference_seconds": 0.05506530299999213
+  },
+  {
+    "n": 6,
+    "seed": 5,
+    "S": 3,
+    "epsilon": "0",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "0",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 1
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.0018539010000040435,
+    "reference_seconds": 0.019258925999963594
+  },
+  {
+    "n": 6,
+    "seed": 5,
+    "S": 3,
+    "epsilon": "1/20",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "0",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 1
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.002341028999978789,
+    "reference_seconds": 0.019114944000023115
+  },
+  {
+    "n": 6,
+    "seed": 5,
+    "S": 3,
+    "epsilon": "0",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "2/5",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "4",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "2/5",
+        "context": [
+          "1/5",
+          "1/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.0033231269999873803,
+    "reference_seconds": 0.017966032000003906
+  },
+  {
+    "n": 6,
+    "seed": 5,
+    "S": 3,
+    "epsilon": "1/20",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "79/200",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "4",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "79/200",
+        "context": [
+          "41/200",
+          "1/5"
+        ],
+        "regret": "1/20",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.004002436999996917,
+    "reference_seconds": 0.018117313999994167
+  },
+  {
+    "n": 6,
+    "seed": 5,
+    "S": 4,
+    "epsilon": "0",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "3/25",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "3/5",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 1
+      },
+      {
+        "distance": "3/25",
+        "context": [
+          "2/25",
+          "3/5"
+        ],
+        "regret": "0",
+        "rival": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.008132251999995788,
+    "reference_seconds": 0.057419621999997617
+  },
+  {
+    "n": 6,
+    "seed": 5,
+    "S": 4,
+    "epsilon": "1/20",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "11/100",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "3/5",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 1
+      },
+      {
+        "distance": "11/100",
+        "context": [
+          "9/100",
+          "3/5"
+        ],
+        "regret": "1/20",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.008969575999969948,
+    "reference_seconds": 0.06388926500000025
+  },
+  {
+    "n": 6,
+    "seed": 5,
+    "S": 4,
+    "epsilon": "0",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "1/2",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "5/2",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 1
+      },
+      {
+        "distance": "1/2",
+        "context": [
+          "1/10",
+          "1/5"
+        ],
+        "regret": "0",
+        "rival": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.007434845000034329,
+    "reference_seconds": 0.058945621000020765
+  },
+  {
+    "n": 6,
+    "seed": 5,
+    "S": 4,
+    "epsilon": "1/20",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "feasible": true,
+    "distance": "49/100",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "5/2",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 1
+      },
+      {
+        "distance": "49/100",
+        "context": [
+          "11/100",
+          "1/5"
+        ],
+        "regret": "1/20",
+        "rival": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 64,
+    "cg_seconds": 0.010389118000034614,
+    "reference_seconds": 0.0651915029999941
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "S": 3,
+    "epsilon": "0",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "33/43",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "78/5",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "43/63",
+        "context": [
+          "0",
+          "37/315"
+        ],
+        "regret": "115/63",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "active": 2
+      },
+      {
+        "distance": "33/43",
+        "context": [
+          "0",
+          "7/215"
+        ],
+        "regret": "0",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 3
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.010168382000017573,
+    "reference_seconds": 0.02439253000000008
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "S": 3,
+    "epsilon": "1/20",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "329/430",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "78/5",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "143/210",
+        "context": [
+          "0",
+          "5/42"
+        ],
+        "regret": "781/420",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "active": 2
+      },
+      {
+        "distance": "329/430",
+        "context": [
+          "0",
+          "3/86"
+        ],
+        "regret": "1/20",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "active": 3
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.011003281999990122,
+    "reference_seconds": 0.023368251000022155
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "S": 3,
+    "epsilon": "0",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "33/43",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "202/5",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "43/63",
+        "context": [
+          "0",
+          "37/315"
+        ],
+        "regret": "115/63",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "active": 2
+      },
+      {
+        "distance": "33/43",
+        "context": [
+          "0",
+          "7/215"
+        ],
+        "regret": "0",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 3
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.009842402000003858,
+    "reference_seconds": 0.02396801399999049
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "S": 3,
+    "epsilon": "1/20",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "329/430",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "202/5",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "143/210",
+        "context": [
+          "0",
+          "5/42"
+        ],
+        "regret": "781/420",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "active": 2
+      },
+      {
+        "distance": "329/430",
+        "context": [
+          "0",
+          "3/86"
+        ],
+        "regret": "1/20",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "active": 3
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.010911858000042685,
+    "reference_seconds": 0.023673641000016232
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "S": 4,
+    "epsilon": "0",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "481/710",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "73/10",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "481/710",
+        "context": [
+          "0",
+          "87/710"
+        ],
+        "regret": "0",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.015506977999962146,
+    "reference_seconds": 0.07877732999997988
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "S": 4,
+    "epsilon": "1/20",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "239/355",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "73/10",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "239/355",
+        "context": [
+          "0",
+          "9/71"
+        ],
+        "regret": "1/20",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.015415111999971032,
+    "reference_seconds": 0.0791124140000079
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "S": 4,
+    "epsilon": "0",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "481/710",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "437/20",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "481/710",
+        "context": [
+          "0",
+          "87/710"
+        ],
+        "regret": "0",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.014322672999981023,
+    "reference_seconds": 0.08899569599998358
+  },
+  {
+    "n": 8,
+    "seed": 4,
+    "S": 4,
+    "epsilon": "1/20",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "239/355",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "437/20",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "active": 1
+      },
+      {
+        "distance": "239/355",
+        "context": [
+          "0",
+          "9/71"
+        ],
+        "regret": "1/20",
+        "rival": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.017962495999995554,
+    "reference_seconds": 0.07972621099997923
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "S": 3,
+    "epsilon": "0",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "21/31",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "37/5",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 1
+      },
+      {
+        "distance": "21/31",
+        "context": [
+          "0",
+          "19/155"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.006869385999948463,
+    "reference_seconds": 0.06096633499998916
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "S": 3,
+    "epsilon": "1/20",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "209/310",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "37/5",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 1
+      },
+      {
+        "distance": "209/310",
+        "context": [
+          "0",
+          "39/310"
+        ],
+        "regret": "1/20",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.007846502000006694,
+    "reference_seconds": 0.05375871199998983
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "S": 3,
+    "epsilon": "0",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "21/31",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "108/5",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "active": 1
+      },
+      {
+        "distance": "108/185",
+        "context": [
+          "3/185",
+          "1/5"
+        ],
+        "regret": "63/37",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      },
+      {
+        "distance": "21/31",
+        "context": [
+          "0",
+          "19/155"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "active": 3
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.012653003000025365,
+    "reference_seconds": 0.05646747699995558
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "S": 3,
+    "epsilon": "1/20",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "209/310",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "108/5",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "active": 1
+      },
+      {
+        "distance": "431/740",
+        "context": [
+          "13/740",
+          "1/5"
+        ],
+        "regret": "1291/740",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      },
+      {
+        "distance": "209/310",
+        "context": [
+          "0",
+          "39/310"
+        ],
+        "regret": "1/20",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "active": 3
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.011559083999998165,
+    "reference_seconds": 0.054811019999988275
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "S": 4,
+    "epsilon": "0",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "0",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "active": 1
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.0075801309999974364,
+    "reference_seconds": 0.296109854000008
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "S": 4,
+    "epsilon": "1/20",
+    "z0": [
+      "1/5",
+      "3/5"
+    ],
+    "target": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "0",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "1/5",
+          "3/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "active": 1
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.011148870999988958,
+    "reference_seconds": 0.3433025470000075
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "S": 4,
+    "epsilon": "0",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "31/260",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "31/20",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "active": 1
+      },
+      {
+        "distance": "31/260",
+        "context": [
+          "25/52",
+          "1/5"
+        ],
+        "regret": "0",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.018752325999969344,
+    "reference_seconds": 0.3032663120000052
+  },
+  {
+    "n": 8,
+    "seed": 5,
+    "S": 4,
+    "epsilon": "1/20",
+    "z0": [
+      "3/5",
+      "1/5"
+    ],
+    "target": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "feasible": true,
+    "distance": "3/26",
+    "trace": [
+      {
+        "distance": "0",
+        "context": [
+          "3/5",
+          "1/5"
+        ],
+        "regret": "31/20",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "active": 1
+      },
+      {
+        "distance": "3/26",
+        "context": [
+          "63/130",
+          "1/5"
+        ],
+        "regret": "1/20",
+        "rival": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "active": 2
+      }
+    ],
+    "decisions": 256,
+    "cg_seconds": 0.02178179300000238,
+    "reference_seconds": 0.3253263940000011
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "sizes": [
+    30,
+    50,
+    100
+  ],
+  "scenarios": [
+    5,
+    10
+  ],
+  "seeds": 10,
+  "requests": 10,
+  "budgets": [
+    4,
+    12,
+    32
+  ],
+  "limit": 0.0,
+  "quick": false,
+  "out": "phase114_large"
+}
