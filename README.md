@@ -11,7 +11,6 @@ Replication package for the article *Certified counterfactual explanations in co
 | `code/` | Python implementation of the forward Benders solver, the exact rational references, the forward–inverse constraint generation, regional certificates and all experiment scripts (see `code/README.md`) |
 | `results/` | Archived raw outputs (JSON, JSONL, CSV, logs) on which every number of the manuscript is based |
 | `data/` | `strikes.csv`: 62 strike-duration observations (public domain subset of Kennan, 1985, as distributed with statsmodels) |
-| `manuscript/` | Submission files (Word), highlights, graphical abstract, figures (PNG and PDF) and Markdown sources |
 | `tests/` | Regression tests that recompute headline numbers from the archived results and re-verify the exported certificates |
 | `docs/` | Evidence index mapping manuscript sections to scripts and outputs |
 
