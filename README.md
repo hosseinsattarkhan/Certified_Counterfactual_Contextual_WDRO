@@ -2,8 +2,8 @@
 
 Replication package for the article *Certified counterfactual explanations in contextual Wasserstein distributionally robust optimization: A decomposition framework with reusable certificates* (M. H. Sattarkhan, Industrial Engineering Department, Yazd University).
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) <!-- replace after the Zenodo deposit -->
-
+[[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) <!-- replace after the Zenodo deposit -->
+](https://doi.org/10.5281/zenodo.25454866)
 ## What this repository contains
 
 | Folder | Content |
