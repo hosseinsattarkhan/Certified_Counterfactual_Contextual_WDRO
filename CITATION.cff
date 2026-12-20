@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article and this archive."
+title: "Replication package: Certified counterfactual explanations in contextual Wasserstein distributionally robust optimization"
+type: software
+version: "1.0.0"
+date-released: "2026-12-20"
+license: MIT
+authors:
+  - family-names: Sattarkhan
+    given-names: Mohammad Hossein
+    email: mh.sattarkhan@stu.yazd.ac.ir
+    affiliation: "Industrial Engineering Department, Yazd University, Yazd, Iran"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the Zenodo deposit
+repository-code: "https://github.com/OWNER/certified-counterfactual-dro"
+keywords:
+  - distributionally robust optimization
+  - counterfactual explanations
+  - Benders decomposition
+  - Wasserstein ambiguity

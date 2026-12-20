@@ -1,0 +1,11 @@
+[project]
+name = "certified-counterfactual-dro"
+version = "1.0.0"
+description = "Replication package: certified counterfactual explanations in contextual Wasserstein distributionally robust optimization"
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Mohammad Hossein Sattarkhan", email = "mh.sattarkhan@stu.yazd.ac.ir" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
