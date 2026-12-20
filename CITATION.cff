@@ -10,10 +10,10 @@ authors:
     given-names: Mohammad Hossein
     email: mh.sattarkhan@stu.yazd.ac.ir
     affiliation: "Industrial Engineering Department, Yazd University, Yazd, Iran"
-# doi: "10.5281/zenodo.XXXXXXX"   # add after the Zenodo deposit
+https://doi.org/10.5281/zenodo.2545866
 repository-code: "https://github.com/hosseinsattarkhan/Certified_Counterfactual_Contextual_WDRO"
 keywords:
-  - distributionally robust optimization
-  - counterfactual explanations
-  - Benders decomposition
-  - Wasserstein ambiguity
+  - Distributionally Robust Optimization
+  - Counterfactual Explanations
+  - Benders Decomposition
+  - Wasserstein Ambiguity
